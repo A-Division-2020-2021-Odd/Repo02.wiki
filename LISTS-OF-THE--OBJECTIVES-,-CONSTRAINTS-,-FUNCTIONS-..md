@@ -1,14 +1,14 @@
- **C.LIST THE OBJECTIVES**
+ **C. LIST THE OBJECTIVES**
  
 01.Light weight
 
- **D.LIST THE CONSTRAINTS**
+ **D. LIST THE CONSTRAINTS**
 
 01.1 to 5 Books
 
 02.5 to 6 feet long
 
-**E.LIST THE FUNCTIONS**
+**E. LIST THE FUNCTIONS**
 
 01.Impact Detecting Machine
 
