@@ -1,6 +1,6 @@
- |TEAM NO.|ROLL NO.|NEED STATEMENT|
- |--------|--------|--------------|
- |02|124 ,118,121,149|STACKING MACHINE|
+ |TEAM NUMBER|ROLL NUMBER|NEED STATEMENT|
+ |-----------|-----------|--------------|
+ |02|124 ,118,121,149|AUTOMATIC STACKING MACHINE|
 
 **A. Identify the users for your solution(Identify as a team)**
 
