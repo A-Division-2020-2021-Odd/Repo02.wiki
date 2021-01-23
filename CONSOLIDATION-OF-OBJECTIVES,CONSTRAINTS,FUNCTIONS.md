@@ -20,7 +20,7 @@
 |01|Impact detecting Machine|Student|Unique|
 |02|remote access|Student|Student|Common|
 |03|Side by Side stacking|Librarian|Common|
-|04|Move back after stacking|Librarian|Common|
+|04|Move back after stacking|Librarian|Common.|
 
 
 
