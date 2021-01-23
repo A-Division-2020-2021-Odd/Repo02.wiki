@@ -12,6 +12,6 @@
 
 01. Impact Detecting Machine
 
-02. Remote access
+02. Remote access.
 
 03. Side by Side
