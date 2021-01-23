@@ -23,7 +23,7 @@ students
 |3. How should the machine be?|Remote access| | |***|
 |4. What should be the extra specification?|light weight|***| | |
 |5. How do you want to books be stacked?|side by side| | |***|
-|6. how long the machine should be?|5-6 feet length| | ***| | 
+|6. how long the machine should be ?|5-6 feet length| | ***| | 
 
 
 
