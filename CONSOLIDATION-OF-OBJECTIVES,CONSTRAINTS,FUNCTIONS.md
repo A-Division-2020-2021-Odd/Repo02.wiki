@@ -3,7 +3,8 @@
 |01. | Machine should be Remote access | Librarian | Common |
 |02. | Machine should be Easily moveable | Librarian | Unique |
 |03. | Machine should be light weight | Student | Unique |
-|04. | Machine should Keep the books side by side | Librarian | unique |
+|04. | Machine should Keep the books side by side | Librarian | Unique |
+|05. | Machine should be impact detecting |Librarian | Unique |
 
 | SERIAL NUMBERS | LIST ALL CONSTRAINTS | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
 |----------------|----------------------|-----------|-------------------------------------|
@@ -17,10 +18,9 @@
 
 | SERIAL NUMBERS | LIST ALL FUNCTIONS | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
 |----------------|--------------------|------------|--------------------------------------|
-|01. | Impact detecting Machine | Student | Unique |
-|02. | Remote access|Student | Common |
-|03. | Side by Side stacking | Librarian | Common |
-|04. | Move back after stacking | Librarian | unique |
+|01. | Remote access|Student | Common |
+|02. | Side by Side stacking | Librarian | Common |
+|03. | Move back after stacking | Librarian | unique |
 
 
 
