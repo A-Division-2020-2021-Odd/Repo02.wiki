@@ -60,3 +60,4 @@ C. Ask questions
 |5.How do you want to books be stacked?|Side by side| | |***|
 |6.How long the machine should be?|5-6 feets length| |***| |
 
+
