@@ -58,6 +58,6 @@ C. Ask questions
 |3.How should the machine be?|Remote access| | |***|
 |4.What should the machine be?|Light weight|***| | |
 |5.How do you want to books be stacked?|Side by side| | |***|
-|6.How long the machine should be?|5-6 feets length| |***| |
+
 
 
