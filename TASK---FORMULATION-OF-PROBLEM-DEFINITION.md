@@ -1,13 +1,13 @@
  | Serial number | Team numbers | Roll numbers | Need statement |
  |---------------|--------------|--------------|----------------|
- | 01. | 02 | 149 , 121 | Automatic stacking machine |                                                                    
+ | 01. | 02 | 149 ,121,124,118 | Automatic stacking machine |                                                                    
                                                                                                                          
                                                                                                                          
-##  ## A. Identify the users for your solution ( Identify as a team )
+  ## A. Identify the users for your solution ( Identify as a team )
   1. Library
   2. Book stall
 
- | ## Serial number | Roll numbers of two members  |
+ |  Serial number | Roll numbers of two members  |
  |---------------|------------------------------|
  | 01. | 149 , 121 |
 
@@ -33,3 +33,30 @@
 | 12.| Any extra specification? | Machine should unstack the books. | objective |
 | 13.| Machine should be fixed or portable? | The machine should be portable. | Objective |
 | 14.| Should the machine be automatic or manual? | The machine should be semiautomatic. | objective |
+
+
+**TEAM NO.02**
+
+**ROLL NUMBERS 124,118,149,121**
+
+**B. Identify the user for your solution(Identify as a team)**
+
+1.Library
+2.Bookstalls
+
+**Roll numbers of two members 124,118**
+
+Which user are you considering?
+
+students
+
+C. Ask questions
+|Frame the question and ask your partner|Answer|obj|cons|Fun|
+|---------------------------------------|------|---|----|---|
+|1.How many Books to you want to keep simultaneously?|1-4 books| |***| |
+|2.How do you know the books are perfectly stacked?|Impact detecting sensors| | |***|
+|3.How should the machine be?|Remote access| | |***|
+|4.What should the machine be?|Light weight|***| | |
+|5.How do you want to books be stacked?|Side by side| | |***|
+|6.How long the machine should be?|5-6 feets length| |***| |
+
