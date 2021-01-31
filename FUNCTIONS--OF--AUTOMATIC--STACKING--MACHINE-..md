@@ -22,6 +22,11 @@
 ![Screenshot (8)](https://user-images.githubusercontent.com/76726136/106384931-88e76180-63f3-11eb-84d2-97f0575e0ac0.png)
 
 ## FUNCTION TREE  WITH CLUSTERING
+![Screenshot (10)](https://user-images.githubusercontent.com/76726136/106385514-ae299f00-63f6-11eb-95d5-80a4f18432d9.png)
+
+
+## MORPH CHART
+
 
 
 
