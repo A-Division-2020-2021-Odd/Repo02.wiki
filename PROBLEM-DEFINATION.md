@@ -66,7 +66,7 @@
 |----------------|--------------------|------------|--------------------------------------|
 |01. | Side by Side stacking | Librarian | Common |
 |02. | Move back after stacking | Librarian | Unique |
-|03. | Impact detecting after book is perfectly stacked | Unique|
+|03. | Impact detecting after book is perfectly stacked | Student | Unique|
 
 ## 9. Final problem defination
  INCLUDE COMMON AND UNIQUE ITEMS FROM THE ABOVE THREE TABLES
