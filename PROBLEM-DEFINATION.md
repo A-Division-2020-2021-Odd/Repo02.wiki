@@ -21,7 +21,7 @@
 | 06.| How do you want to stack the books? | horizontally side by side. | | | *** |
 | 07.| How many books do you want to stack simultaneously?| At least 1-5 books simultaneously.| | *** | |
 | 08.| How many books do you want to stack in one row? | At least 10-15 books in one row. | | *** | |
-| 09.| How should the machine be? | Remote assess and easily moveable.| *** | | |
+| 09.| How should the machine be? | Remote access and easily moveable.| *** | | |
 | 10.| How much can you pay for machine? | The cost of the machine should be within Rs-4000. | | *** | |
 | 11.| Any extra specification? | Machine should unstack the books. | *** | | |
 | 12.| Machine should be fixed or portable? | The machine should be portable. | *** | | |
@@ -33,7 +33,7 @@
 |---------------------------------------|------|---|----|---|
 |1.How many Books to you want to keep simultaneously?|1-4 books| |***| |
 |2.How do you know the books are perfectly stacked?|Impact detecting sensors| | |***|
-|3.How should the machine be?|Remote access| | |***|
+|3.How should the machine be?|Remote access|*** | | |
 |4.What should the machine be?|Light weight|***| | |
 |5.How do you want to books be stacked?|Side by side| | |***|
 
@@ -44,8 +44,9 @@
 |01. | Machine should be Remote access | Librarian | Common |
 |02. | Machine should be Easily moveable | Librarian | Unique |
 |03. | Machine should be light weight | Student | Unique |
-|04. | Machine should Keep the books side by side | Librarian | Unique |
-|05. | Machine should be impact detecting |Librarian | Unique |
+|04. | Machine should Keep the books side by side | Librarian | Common |
+|05. | Machine should be portable | Librarian | Unique |
+|06. | Machine should be semiautomatic |Librarian | Unique |
 
 ## 7. Consolidate the constraints for both users
 
@@ -53,7 +54,7 @@
 |----------------|----------------------|-----------|-------------------------------------|
 |01. | Maximum 2 books to be stack | Librarian | Unique |
 |02. | Machine should stack 50 Books per Day | Librarian | Unique |
-|03. | Machine should stack 1-5 Books simultaneously | Librarian | Contradictory |
+|03. | Machine should stack 1-5 Books simultaneously | Librarian | Unique |
 |04. | Machine should be 1-3 feet | Student | Unique |
 |05. | Dimmension of the machine should be 1.5 ft * 1.5 ft * 1.5 ft | Librarian | Unique |
 |06. | Cost of the machine should be within Rs 4,000 | Librarian | Unique |
@@ -63,9 +64,9 @@
 
 | SERIAL NUMBERS | LIST ALL FUNCTIONS | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
 |----------------|--------------------|------------|--------------------------------------|
-|01. | Remote access|Student | Common |
-|02. | Side by Side stacking | Librarian | Common |
-|03. | Move back after stacking | Librarian | unique |
+|01. | Side by Side stacking | Librarian | Common |
+|02. | Move back after stacking | Librarian | Unique |
+|03. | Impact detecting after book is perfectly stacked | Unique|
 
 ## 9. Final problem defination
  INCLUDE COMMON AND UNIQUE ITEMS FROM THE ABOVE THREE TABLES
