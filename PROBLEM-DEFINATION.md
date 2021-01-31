@@ -11,22 +11,21 @@
 
 ## 4.List of questions and answers for user 1 
 
-| Serial numbers | Frame the questions and ask your partner | Answer | Objectives , constraints , functions |
-|----------------|------------------------------------------|--------|--------------------------------------|
-| 01.| Where do you stack books? | In the book shelf. | Constraint |
-| 02.| what should be the size of the machine? | Dimmensions : 1.5 ft *1.5 ft *1.5 ft. | Constraint |
-| 03.| What should be the maximum weight of the machine? | Less than 2 kg. | Constraint |
-| 04.| How many books do you want to stack in one minute? | Maximum 2 books. | Constraint |
-| 05.| How many books do you want to stack per day ?| At least 50 books per day. | Constraint |
-| 06.| How do you want to stack the books? | horizontally side by side. | Function |
-| 07.| How many books do you want to stack simultaneously?| At least 1-5 books simultaneously. | Constraint |
-| 08.| How many books do you want to stack in one row? | At least 10-15 books in one row. | Constraint |
-| 09.| What feature do you want machine to do? | Sense the front and back of the books. | Function |
-| 10.| How should the machine be? | Remote assess and easily moveable.| Objective |
-| 11.| How much can you pay for machine? | The cost of the machine should be within Rs-4000. | Constraint |
-| 12.| Any extra specification? | Machine should unstack the books. | objective |
-| 13.| Machine should be fixed or portable? | The machine should be portable. | Objective |
-| 14.| Should the machine be automatic or manual? | The machine should be semiautomatic. | objective |
+| Serial numbers | Frame the questions and ask your partner | Answer | Objectives | constraints | functions |
+|----------------|------------------------------------------|--------|------------|-------------|-----------|
+| 01.| Where do you stack books? | In the book shelf. | Objective | | |
+| 02.| what should be the size of the machine? | Dimmensions : 1.5 ft *1.5 ft *1.5 ft. | | Constraint | |
+| 03.| What should be the maximum weight of the machine? | Less than 2 kg. | | Constraint | |
+| 04.| How many books do you want to stack in one minute? | Maximum 2 books. | | Constraint | |
+| 05.| How many books do you want to stack per day ?| At least 50 books per day. | | Constraint | |
+| 06.| How do you want to stack the books? | horizontally side by side. | | | Function |
+| 07.| How many books do you want to stack simultaneously?| At least 1-5 books simultaneously.| | Constraint | |
+| 08.| How many books do you want to stack in one row? | At least 10-15 books in one row. | | Constraint | |
+| 09.| How should the machine be? | Remote assess and easily moveable.| Objective | | |
+| 10.| How much can you pay for machine? | The cost of the machine should be within Rs-4000. | | Constraint | |
+| 11.| Any extra specification? | Machine should unstack the books. | objective | | |
+| 12.| Machine should be fixed or portable? | The machine should be portable. | Objective | | |
+| 13.| Should the machine be automatic or manual? | The machine should be semiautomatic. | objective | | |
 
 ## 5. List of functions and answers for user 2
 
