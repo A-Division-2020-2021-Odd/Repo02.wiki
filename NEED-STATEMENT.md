@@ -31,40 +31,4 @@ Stackers are used to stacking in different patterns, such as cone stacking and c
 |09|https:??youtu.be/VtVTSCbXVhE|escapement conveyor and stacking this model's low guide rail allow an extreme amount of flexibility in labeling and stacking application|screws, chin drives 220/330v-3phase-50hz battery, gears robotic arm, nuts|sensors, display, wires, control panels, button|it provides high quality for labeling and stacking application|
 |10|https://youtu.be/REo6oDwGsbU|this model ide is for cd cases, DVD cases, blue-ray cases, and other similar products|screws, battery, gears, circuit, robotic arm|display, sensor, control panel, button, motors, wires|this model is used for cd cases, blue-ray cases, boxes many more things high production easy to operation|
 
-| SERIAL NUMBERS | LIST ALL OBJECTIVES | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
-|----------------|---------------------|------------|--------------------------------------|
-|01. | Machine should be Remote access | Librarian | Common |
-|02. | Machine should be Easily moveable | Librarian | Unique |
-|03. | Machine should be light weight | Student | Unique |
-|04. | Machine should Keep the books side by side | Librarian | Unique |
-|05. | Machine should be impact detecting |Librarian | Unique |
-
-| SERIAL NUMBERS | LIST ALL CONSTRAINTS | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
-|----------------|----------------------|-----------|-------------------------------------|
-|01. | Maximum 2 books to be stack | Librarian | Unique |
-|02. | Machine should stack 50 Books per Day | Librarian | Unique |
-|03. | Machine should stack 1-5 Books simultaneously | Librarian | Contradictory |
-|04. | Machine should be 1-3 feet | Student | Unique |
-|05. | Dimmension of the machine should be 1.5 ft * 1.5 ft * 1.5 ft | Librarian | Unique |
-|06. | Cost of the machine should be within Rs 4,000 | Librarian | Unique |
-
-
-| SERIAL NUMBERS | LIST ALL FUNCTIONS | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
-|----------------|--------------------|------------|--------------------------------------|
-|01. | Remote access|Student | Common |
-|02. | Side by Side stacking | Librarian | Common |
-|03. | Move back after stacking | Librarian | unique |
-
-
-
-
-
-
-
-
-
-
-
-
-
 
