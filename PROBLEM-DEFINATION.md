@@ -7,7 +7,7 @@
   2. Book stall owner
 
  ## 3. Where will the solution be used? 
-  ~ Librarian 
+  ~ Library
 
 ## 4.List of questions and answers for user 1 
 
