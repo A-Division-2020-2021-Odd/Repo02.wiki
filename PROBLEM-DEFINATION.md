@@ -1,18 +1,15 @@
- | Serial number | Team numbers | Roll numbers | Need statement |
- |---------------|--------------|--------------|----------------|
- | 01. | 02 | 149 ,121,124,118 | Automatic stacking machine |                                                                    
+ ## 1. Add need statement : 
+  ~ Automatic stacking machine                                                                 
                                                                                                                          
                                                                                                                          
-  ## A. Identify the users for your solution ( Identify as a team )
-  1. Library
-  2. Book stall
+  ## 2. Identify the users for your solution ( Identify as a team )
+  1. Librarian
+  2. Book stall owner
 
-
- Which user are you considering? 
-
+ ## 3. Where will the solution be used? 
   ~ Librarian 
 
-##  B. Ask questions   
+## 4.List of questions and answers for user 1 
 
 | Serial numbers | Frame the questions and ask your partner | Answer | Objectives , constraints , functions |
 |----------------|------------------------------------------|--------|--------------------------------------|
@@ -31,18 +28,8 @@
 | 13.| Machine should be fixed or portable? | The machine should be portable. | Objective |
 | 14.| Should the machine be automatic or manual? | The machine should be semiautomatic. | objective |
 
+## 5. List of functions and answers for user 2
 
-
-**B. Identify the user for your solution(Identify as a team)**
-
-1.Library
-2.Bookstalls
-
-Which user are you considering?
-
-students
-
-C. Ask questions
 |Frame the question and ask your partner|Answer|obj|cons|Fun|
 |---------------------------------------|------|---|----|---|
 |1.How many Books to you want to keep simultaneously?|1-4 books| |***| |
@@ -51,25 +38,7 @@ C. Ask questions
 |4.What should the machine be?|Light weight|***| | |
 |5.How do you want to books be stacked?|Side by side| | |***|
 
-## A. LIST THE OBJECTIVES
-
-1. Light weight 
-2. Easily moveable
-3. High reach
-
-## B. LIST THE CONSTRAINTS
-
-1. Stack 1-5 books simultaneously
-2. Weight of the book maximum 100gm
-3. Width of the book should be 5cm
-4. Dimmensions must be 1.5 ft* 1.5 ft* 1.5ft*
-
-## C. LIST THE FUNCTIONS
-
-1. Stack books vertically side by side
-2. Move back to origin after stacking
-3. Impact detecting
-4. Remote access
+6. Consolidate the objective for both users
 
 | SERIAL NUMBERS | LIST ALL OBJECTIVES | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
 |----------------|---------------------|------------|--------------------------------------|
@@ -78,6 +47,8 @@ C. Ask questions
 |03. | Machine should be light weight | Student | Unique |
 |04. | Machine should Keep the books side by side | Librarian | Unique |
 |05. | Machine should be impact detecting |Librarian | Unique |
+
+7. Consolidate the constraints for both users
 
 | SERIAL NUMBERS | LIST ALL CONSTRAINTS | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
 |----------------|----------------------|-----------|-------------------------------------|
@@ -89,6 +60,7 @@ C. Ask questions
 |06. | Cost of the machine should be within Rs 4,000 | Librarian | Unique |
 |07. | Length of the book must be 1-5 cm | Librarian | Unique |
 
+8.Consolidate the functions for both users
 
 | SERIAL NUMBERS | LIST ALL FUNCTIONS | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
 |----------------|--------------------|------------|--------------------------------------|
@@ -96,7 +68,7 @@ C. Ask questions
 |02. | Side by Side stacking | Librarian | Common |
 |03. | Move back after stacking | Librarian | unique |
 
-###  FRAME THE PROBLEM DEFINITION.
+###  FINAL PROBLEM DEFINITION.
  INCLUDE COMMON AND UNIQUE ITEMS FROM THE ABOVE THREE TABLES
 
 **OBJECTIVES:** Design an automatic stacking machine for the librarian which senses the back side and the front side of the books, it should reach the height up to 1-3 feet, it should be light in weight the machine should be remote access and easily moveable, reach good height, durable for 2 years, machine should have an impact detecting sensors if it touches the wall. 
