@@ -27,6 +27,8 @@
 
 ## MORPH CHART
 
+![morph chart](https://user-images.githubusercontent.com/76726136/106385560-e9c46900-63f6-11eb-8dc7-19927f3e74ff.png)
+
 
 
 
