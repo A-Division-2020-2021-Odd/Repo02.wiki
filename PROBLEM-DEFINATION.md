@@ -38,7 +38,7 @@
 |4.What should the machine be?|Light weight|***| | |
 |5.How do you want to books be stacked?|Side by side| | |***|
 
-6. Consolidate the objective for both users
+## 6. Consolidate the objective for both users
 
 | SERIAL NUMBERS | LIST ALL OBJECTIVES | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
 |----------------|---------------------|------------|--------------------------------------|
@@ -48,7 +48,7 @@
 |04. | Machine should Keep the books side by side | Librarian | Unique |
 |05. | Machine should be impact detecting |Librarian | Unique |
 
-7. Consolidate the constraints for both users
+## 7. Consolidate the constraints for both users
 
 | SERIAL NUMBERS | LIST ALL CONSTRAINTS | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
 |----------------|----------------------|-----------|-------------------------------------|
@@ -60,7 +60,7 @@
 |06. | Cost of the machine should be within Rs 4,000 | Librarian | Unique |
 |07. | Length of the book must be 1-5 cm | Librarian | Unique |
 
-8.Consolidate the functions for both users
+## 8.Consolidate the functions for both users
 
 | SERIAL NUMBERS | LIST ALL FUNCTIONS | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
 |----------------|--------------------|------------|--------------------------------------|
@@ -68,7 +68,7 @@
 |02. | Side by Side stacking | Librarian | Common |
 |03. | Move back after stacking | Librarian | unique |
 
-###  FINAL PROBLEM DEFINITION.
+## 9. Final problem defination
  INCLUDE COMMON AND UNIQUE ITEMS FROM THE ABOVE THREE TABLES
 
 **OBJECTIVES:** Design an automatic stacking machine for the librarian which senses the back side and the front side of the books, it should reach the height up to 1-3 feet, it should be light in weight the machine should be remote access and easily moveable, reach good height, durable for 2 years, machine should have an impact detecting sensors if it touches the wall. 
