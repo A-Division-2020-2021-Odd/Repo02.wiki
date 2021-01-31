@@ -21,7 +21,7 @@
 | 03.| What should be the maximum weight of the machine? | Less than 2 kg. | Constraint |
 | 04.| How many books do you want to stack in one minute? | Maximum 2 books. | Constraint |
 | 05.| How many books do you want to stack per day ?| At least 50 books per day. | Constraint |
-| 06.| How do you want to stack the books? | Vertically side by side. | Function |
+| 06.| How do you want to stack the books? | horizontally side by side. | Function |
 | 07.| How many books do you want to stack simultaneously?| At least 1-5 books simultaneously. | Constraint |
 | 08.| How many books do you want to stack in one row? | At least 10-15 books in one row. | Constraint |
 | 09.| What feature do you want machine to do? | Sense the front and back of the books. | Function |
@@ -70,16 +70,6 @@ C. Ask questions
 2. Move back to origin after stacking
 3. Impact detecting
 4. Remote access
-###  FRAME THE PROBLEM DEFINITION.
- INCLUDE COMMON AND UNIQUE ITEMS FROM THE ABOVE THREE TABLES
-
-**OBJECTIVES:** Design an automatic stacking machine for the librarian which senses the back side and the front side of the books, it should reach the height up to 1-3 feet, it should be light in weight the machine should be remote access and easily moveable, reach good height, durable for 2 years, machine should have an impact detecting sensors if it touches the wall. 
-
-**CONSTRAINTS:** The machine must not exceed the volume of 3 cubic feet and should be able to stack 50 books per day and the budget to build it should not exceed RS4000 the machine should stack 5 books simultaneously and should stack atleast 15 books in each row.
-
-**FUNCTIONS:** The machine should be able to stack the book's side by side horizontally, and should move back after stacking and pick a book with good grip.
-
-
 
 | SERIAL NUMBERS | LIST ALL OBJECTIVES | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
 |----------------|---------------------|------------|--------------------------------------|
@@ -97,6 +87,7 @@ C. Ask questions
 |04. | Machine should be 1-3 feet | Student | Unique |
 |05. | Dimmension of the machine should be 1.5 ft * 1.5 ft * 1.5 ft | Librarian | Unique |
 |06. | Cost of the machine should be within Rs 4,000 | Librarian | Unique |
+|07. | Length of the book must be 1-5 cm | Librarian | Unique |
 
 
 | SERIAL NUMBERS | LIST ALL FUNCTIONS | USER GROUP | WRITE(COMMON, UNIQUE, CONTRADICTORY) |
@@ -104,6 +95,17 @@ C. Ask questions
 |01. | Remote access|Student | Common |
 |02. | Side by Side stacking | Librarian | Common |
 |03. | Move back after stacking | Librarian | unique |
+
+###  FRAME THE PROBLEM DEFINITION.
+ INCLUDE COMMON AND UNIQUE ITEMS FROM THE ABOVE THREE TABLES
+
+**OBJECTIVES:** Design an automatic stacking machine for the librarian which senses the back side and the front side of the books, it should reach the height up to 1-3 feet, it should be light in weight the machine should be remote access and easily moveable, reach good height, durable for 2 years, machine should have an impact detecting sensors if it touches the wall. 
+
+**CONSTRAINTS:** The machine must not exceed the volume of 3 cubic feet and should be able to stack 50 books per day and the budget to build it should not exceed RS4000 the machine should stack 5 books simultaneously and should stack atleast 15 books in each row.
+
+**FUNCTIONS:** The machine should be able to stack the book's side by side horizontally, and should move back after stacking and pick a book with good grip.
+
+
 
  
 
