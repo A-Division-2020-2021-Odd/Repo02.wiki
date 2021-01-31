@@ -13,19 +13,19 @@
 
 | Serial numbers | Frame the questions and ask your partner | Answer | Objectives | constraints | functions |
 |----------------|------------------------------------------|--------|------------|-------------|-----------|
-| 01.| Where do you stack books? | In the book shelf. | Objective | | |
-| 02.| what should be the size of the machine? | Dimmensions : 1.5 ft *1.5 ft *1.5 ft. | | Constraint | |
-| 03.| What should be the maximum weight of the machine? | Less than 2 kg. | | Constraint | |
-| 04.| How many books do you want to stack in one minute? | Maximum 2 books. | | Constraint | |
-| 05.| How many books do you want to stack per day ?| At least 50 books per day. | | Constraint | |
-| 06.| How do you want to stack the books? | horizontally side by side. | | | Function |
-| 07.| How many books do you want to stack simultaneously?| At least 1-5 books simultaneously.| | Constraint | |
-| 08.| How many books do you want to stack in one row? | At least 10-15 books in one row. | | Constraint | |
-| 09.| How should the machine be? | Remote assess and easily moveable.| Objective | | |
-| 10.| How much can you pay for machine? | The cost of the machine should be within Rs-4000. | | Constraint | |
-| 11.| Any extra specification? | Machine should unstack the books. | objective | | |
-| 12.| Machine should be fixed or portable? | The machine should be portable. | Objective | | |
-| 13.| Should the machine be automatic or manual? | The machine should be semiautomatic. | objective | | |
+| 01.| Where do you stack books? | In the book shelf. | *** | | |
+| 02.| what should be the size of the machine? | Dimmensions : 1.5 ft *1.5 ft *1.5 ft. | | *** | |
+| 03.| What should be the maximum weight of the machine? | Less than 2 kg. | | *** | |
+| 04.| How many books do you want to stack in one minute? | Maximum 2 books. | | *** | |
+| 05.| How many books do you want to stack per day ?| At least 50 books per day. | | *** | |
+| 06.| How do you want to stack the books? | horizontally side by side. | | | *** |
+| 07.| How many books do you want to stack simultaneously?| At least 1-5 books simultaneously.| | *** | |
+| 08.| How many books do you want to stack in one row? | At least 10-15 books in one row. | | *** | |
+| 09.| How should the machine be? | Remote assess and easily moveable.| *** | | |
+| 10.| How much can you pay for machine? | The cost of the machine should be within Rs-4000. | | *** | |
+| 11.| Any extra specification? | Machine should unstack the books. | *** | | |
+| 12.| Machine should be fixed or portable? | The machine should be portable. | *** | | |
+| 13.| Should the machine be automatic or manual? | The machine should be semiautomatic. | *** | | |
 
 ## 5. List of functions and answers for user 2
 
