@@ -1,1 +1,1 @@
-Welcome to the Repo02 wiki!
+Welcome to the GitHub page of Team 2 
