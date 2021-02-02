@@ -17,15 +17,16 @@ Assign weightage for the stated objectives
 |5.|Cost|07|
 
 ## PUGH CHART
-|S.no|Weightage|Design Idea 1 |Design Idea 2 |Design Idea 3|Design Idea 4|
-|----|---------|--------------|--------------|-------------|-------------|
-|01.|Ease of use|09|Detum|-|+|++|
-|02.|Portability|08|Detum|+|++|+|
-|03.|Use of standard parts|05|Detum|--|+|++|
-|04.|Cost|07|Detum|--|+|++|
-|05.|+Score|29||8|37|50|
-|06.|-Score||-33|0|0|
-|07.|total|-4|8|37|50|
+|S.no|Objectives|Weightage|Design Idea 1 |Design Idea 2 |Design Idea 3|Design Idea 4|
+|----|----------|---------|--------------|--------------|-------------|-------------|
+|01.|Safety|0|Detum|-|+|-|
+|02.|Ease of use|09|Detum|-|++|+|
+|03.|Portability|08|Detum|-|++|+|
+|04.|Use of standard parts|05|Detum|+|+|++|
+|05.|Cost|07|Detum|--|+|++|
+|06.|+Score|29|Detum|5|46|41|
+|07.|-Score|0|Detum|0|-31|0|0|
+|08.|Total|0|Detum|-26|46|41|
 
 The best concept selected is Design 4 .
 
@@ -37,19 +38,19 @@ Justification:
 ||Portability|D||
 ||Use of standard parts|D||
 ||Cost|D||
-|02.|Safety|0||
+|02.|Safety|-||
 ||Ease of use|-||
-||Portability|+||
-||Use of standard parts|--||
-||Cost|--||
-|03.|Safety|0||
-|| Ease of use |+||
-|| Portability|++||
-|| Use of standard parts|+||
-|| cost|++||
-|04.|Safety|0||
+||Portability|-|its huge setup|
+||Use of standard parts|+||
+||Cost|--|it costs very high|
+|03.|Safety|+||
 ||Ease of use|++||
-||Portability |+||
+||Portability|++||
+||Use of standard parts|+||
+||Cost|+||
+|04.|Safety|-||
+||Ease of use|+||
+||Portability|+||
 ||Use of standard parts|++||
 ||Cost|++||
 
