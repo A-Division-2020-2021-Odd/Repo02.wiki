@@ -41,7 +41,7 @@ Justification:
 |02.|Safety|-||
 ||Ease of use|-||
 ||Portability|-|its huge setup|
-||Use of standard parts|+||
+||Use of standard parts|+|yes|
 ||Cost|--|it costs very high|
 |03.|Safety|+||
 ||Ease of use|++||
