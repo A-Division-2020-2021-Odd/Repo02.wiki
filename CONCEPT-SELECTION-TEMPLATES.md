@@ -33,26 +33,26 @@ The best concept selected is Design 4 .
 Justification:
 |Design Idea no.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-|01.|Safety|D||
-||Ease of use|D||
-||Portability|D||
-||Use of standard parts|D||
-||Cost|D||
-|02.|Safety|-||
+|01.|Safety|D|-|
+||Ease of use|D|-|
+||Portability|D|-|
+||Use of standard parts|D|-|
+||Cost|D|-|
+|02.|Safety|-|-|
 ||Ease of use|-||
 ||Portability|-|its huge setup|
 ||Use of standard parts|+|yes|
 ||Cost|--|it costs very high|
-|03.|Safety|+||
-||Ease of use|++||
-||Portability|++||
-||Use of standard parts|+||
-||Cost|+||
-|04.|Safety|-||
+|03.|Safety|+|-|
+||Ease of use|++|Robotic arm|
+||Portability|++|Can be easily lifted |
+||Use of standard parts|+|yes|
+||Cost|+|Cost is affordable|
+|04.|Safety|-|-|
 ||Ease of use|+||
-||Portability|+||
-||Use of standard parts|++||
-||Cost|++||
+||Portability|+|Light weight|
+||Use of standard parts|++|Scissor mechanism|
+||Cost|++|Cost is affordable|
 
 
 
