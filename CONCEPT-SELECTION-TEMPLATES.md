@@ -36,15 +36,15 @@ Justification:
 ||fast|D|-|
 |02.|Remote access|-|-|
 ||Easy to move|-||
-||automated|-|its huge setup|
+||automated|-||
 ||fast|+|yes|
 |03.|Remote access|+|-|
 ||Easy to move|++|Robotic arm|
-||automated|++|Can be easily lifted |
+||automated|++| |
 ||fast|+|yes|
 |04.|Remote access|-|-|
 ||Easy to move|+||
-||automated|+|Light weight|
+||automated|+||
 ||fast|++|Scissor mechanism|
 
 
