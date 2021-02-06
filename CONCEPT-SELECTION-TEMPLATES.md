@@ -10,11 +10,9 @@ Assign weightage for the stated objectives
 | S.no | Objectives | Weightage |
 |------|------------|-----------|
 |1.| Remote access|06|
-|2.| Easily moveable| 09|
-|3.| Light weight|08|
-|4.| Side by side stacking|05|
-|5.|Portability|07|
-|6. |Semiautomatic|10|
+|2.| Easy to use| 09|
+|3.| automated|08|
+|4.| fast|05|
 
 ## PUGH CHART
 |S.no|Objectives|Weightage|Design Idea 1 |Design Idea 2 |Design Idea 3|Design Idea 4|
