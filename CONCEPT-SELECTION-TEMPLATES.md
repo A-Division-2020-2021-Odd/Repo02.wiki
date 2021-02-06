@@ -17,7 +17,7 @@ Assign weightage for the stated objectives
 ## PUGH CHART
 |S.no|Objectives|Weightage|Design Idea 1 |Design Idea 2 |Design Idea 3|Design Idea 4|
 |----|----------|---------|--------------|--------------|-------------|-------------|
-|01.|Remote access|06|Detum|-|+|++|
+|01.|Remote access|06|Detum|=|+|++|
 |02.|Easy to move|09|Detum|-|++|-|
 |03.|automated|08|Detum|-|++|+|
 |04.|fast |05|Detum|+|+|++|
