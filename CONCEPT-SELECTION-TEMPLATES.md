@@ -45,7 +45,7 @@ Justification:
 |04.|Remote access|-|-|
 ||Easy to move|+||
 ||automated|+||
-||fast|++|Scissor mechanism|
+||fast|-||
 
 
 
