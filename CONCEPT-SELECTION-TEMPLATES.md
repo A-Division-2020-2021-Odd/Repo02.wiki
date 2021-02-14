@@ -25,11 +25,11 @@ Assign weightage for the stated objectives
 |02.|Easily moveable|08|Detum|-|++|+|
 |03.|light weight|07|Detum|-|+|+|
 |04.|side by side |05|Detum|-|+|+|
-|05.|portable|06|Detum|-|+|-|
+|05.|portable|06|Detum|-|+|+|
 |06.|semiautomatic|01|Detum|-|-|-|
-|07.|+Score|27|Detum|0|34|20|
-|08.|-Score|00|Detum|-27|-1|-7|
-|09.|Total|27|Detum|-52|33|13|
+|07.|+Score|27|Detum|0|34|26|
+|08.|-Score|00|Detum|-27|-1|-1|
+|09.|Total|27|Detum|-52|33|25|
 
 The best concept selected is Design 3 .
 
@@ -43,23 +43,23 @@ Justification:
 ||portable|D|0|
 ||semiautomatic|D|0|
 |02.|Remote access|0|-|
-||Easily moveable|-||
-||light weight|-||
-||side by side|-|yes|
-||portable|-||
-||semiautomatic|-||
+||Easily moveable|-|Design is not moveable because, it has stands not wheels hence it is stagnant. |
+||light weight|-|Design is not light weight because, it consists of conveyor belt and stands which are heavier.|
+||side by side|-|Design can't stack books side by side because,books are placed horizontally on the conveyor belt and mechanical arm cannot pick the books.|
+||portable|-|Design is heavier hence, it can't be moved.|
+||semiautomatic|-|Design is not semiautomatic|
 |03.|Remote access|0|-|
-||Easily moveable|++|Robotic arm|
-||light weight|+| |
-||side by side|+|yes|
-||portable|+||
-||semiautomatic|-||
+||Easily moveable|++|Design is easily moveable because,it consists wheels which enables smooth moving performance.|
+||light weight|+|Design is light weight because,heavy components are not used .|
+||side by side|+|Design can stack books side by side horizontally.|
+||portable|+|Design is portable since, it is light weight.|
+||semiautomatic|-|Design is not semiautomatic |
 |04.|Remote access|0|-|
-||Easily moveable|+||
-||light weight|+||
-||side by side|+||
-||portable|-||
-||semiautomtic|-||
+||Easily moveable|+|Design is easily moveable because,pivots are used which helps design to move easily.|
+||light weight|+|Design is light weight since, it consists scissor mechanism which is not heavier. |
+||side by side|+|Design can stack books side by side because,it contains motor controlled by key board inputs and even touch sensors.|
+||portable|+|Since the design is light weight machine is portable.|
+||semiautomtic|-|Design is not semiautomatic.|
 
 
 
