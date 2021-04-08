@@ -7,3 +7,5 @@
 
 ## SPRINT 3 3D MODEL
 ![3D 3](https://user-images.githubusercontent.com/76861983/114067483-7ccbc480-98ba-11eb-84c4-2aa23b2f0b48.jpeg)
+
+## 3D MODEL 
