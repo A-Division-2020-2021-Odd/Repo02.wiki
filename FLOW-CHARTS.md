@@ -7,4 +7,8 @@
 
 
 ## SPRINT 3 FLOW CHART
+![servo2](https://user-images.githubusercontent.com/76861983/114012855-7ae70e80-9884-11eb-8c18-03f5867cfa99.jpeg)
+
+
+## FINAL FLOW CHART OF PROJECT
 
